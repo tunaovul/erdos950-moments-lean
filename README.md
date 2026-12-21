@@ -25,7 +25,7 @@ the companion note
 
 The two asymptotics are formal-conjectures' `Erdos950.erdos_950.variants.debruijn_erdos_turan`,
 a side statement to [Erdős problem #950](https://www.erdosproblems.com/950). The three questions
-of the problem itself ($\liminf f = 1$, $\limsup f = \infty$, $f(n) = o(\log\log n)$) are open, and
+of the problem itself ($`\liminf f = 1`$, $`\limsup f = \infty`$, $`f(n) = o(\log\log n)`$) are open, and
 this repository does not address them.
 
 ## The theorem
